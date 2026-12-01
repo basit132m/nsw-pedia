@@ -90,7 +90,7 @@ faq:
   - question: Can you replay chapters or return to Rogueport after beating the game?
     answer: Yes, after completing the final boss and watching the credits, loading your save file places you right back in Rogueport to complete remaining trouble center requests, find hidden shine sprites, and conquer the Pit of 100 Trials.
 relatedGames:
-  - super-mario-bros.-wonder
+  - super-mario-bros.-wonder-1
 eshopUrl: https://datadock-host.site/f/nm5hfH6c
 wikidataId: ''
 igdbId: null

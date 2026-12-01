@@ -70,7 +70,7 @@ faq:
   - question: What is the main benefit of "Breezy" mode?
     answer: Breezy mode makes battles easier by increasing damage dealt, lowering enemy stats, and expanding item inventory storage capacity.
 relatedGames:
-  - super-mario-bros.-wonder
+  - super-mario-bros.-wonder-1
 eshopUrl: https://datadock-host.site/f/LzrboOiZ
 wikidataId: ''
 igdbId: null

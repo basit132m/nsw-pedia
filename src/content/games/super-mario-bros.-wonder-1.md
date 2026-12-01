@@ -1,4 +1,6 @@
 ---
+aliases:
+  - /roms/super-mario-bros.-wonder
 title: Super Mario Bros. Wonder
 alternateTitles:
   - Mario Wonder
