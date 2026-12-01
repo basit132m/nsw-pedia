@@ -1,4 +1,6 @@
 ---
+aliases:
+  - /roms/the-legend-of-zelda-echoes-of-wisdom
 title: The Legend of Zelda Echoes of Wisdom
 alternateTitles: []
 summary: |-
