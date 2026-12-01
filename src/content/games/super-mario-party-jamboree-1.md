@@ -1,4 +1,6 @@
 ---
+aliases:
+  - /roms/super-mario-party-jamboree
 title: Super Mario Party Jamboree
 alternateTitles:
   - Super Mario Party Jamboree
