@@ -1,4 +1,6 @@
 ---
+aliases:
+  - /roms/the-legend-of-zelda-skyward-sword-hd
 title: 'The Legend of Zelda: Skyward Sword HD'
 alternateTitles:
   - Zelda Skyward Sword HD
